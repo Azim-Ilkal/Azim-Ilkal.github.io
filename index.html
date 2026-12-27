@@ -533,8 +533,13 @@
                 <p>Design and machine a gyroscope that spins smoothly and stays balanced.</p></div>
               <div class="cap"><div class="k">My role</div>
                 <p>Modeled it in SolidWorks, then machined every part from aluminum on a lathe, mill, CNC, and drill press: a diamond frame with lightening holes, a turned rotor on a center axle, and brass pivots. Critical features held to <strong>&plusmn;0.005&Prime;</strong>.</p></div>
+              <div class="cap"><div class="k">Challenge</div>
+                <p>I broke my right hand partway through, so I machined every part one-handed with my
+                left. It meant slower setups and extra care on every cut, but the parts still held
+                tolerance.</p></div>
               <div class="cap"><div class="k">Outcome</div>
-                <p>A balanced gyroscope that spins true on its pivots.</p></div>
+                <p>The spec was a <strong>2:30</strong> minimum spin. With the broken hand I couldnWith my hand in a cast I couldn&rsquo;trsquo;t
+                get a full pull, so my instructor spun it, and it ran <strong>3:04</strong>, 34 seconds over.</p></div>
             </div>
             <div class="specs">
               <div class="st">Specifications</div>
@@ -543,6 +548,7 @@
               <div class="spec"><span class="sk">Frame</span><span class="sv">Milled, lightening holes</span></div>
               <div class="spec"><span class="sk">Rotor</span><span class="sv">Turned</span></div>
               <div class="spec"><span class="sk">Tolerance</span><span class="sv">&plusmn;0.005&Prime;</span></div>
+              <div class="spec"><span class="sk">Spin time</span><span class="sv">3:04 (min 2:30)</span></div>
               <div class="spec"><span class="sk">Machines</span><span class="sv">Lathe, mill, CNC, drill press</span></div>
               <div class="spec"><span class="sk">CAD</span><span class="sv">SolidWorks</span></div>
             </div>
@@ -934,46 +940,43 @@ if __name__ == "__main__":
       </div>
     </article>
 
-    <article class="proj panel reveal" data-cat="electronics">
-      <button class="proj-head" aria-expanded="false" aria-controls="p10">
-        <span class="pthumb"><img src="images/thumbs/hat1.jpg" alt="" loading="lazy"></span>
+    <article class="proj panel reveal" data-cat="aircraft">
+      <button class="proj-head" aria-expanded="false" aria-controls="p1">
+        <span class="pthumb noimg"><span class="nk">CFD</span><span class="nv">35 &rarr; 88 mph</span></span>
         <span class="pmain">
-          <span class="ptitle">BAT Hat - Obstacle-Detection Wearable</span>
-          <span class="psum">Led a 4-person team building a cap-mounted ultrasonic wearable that signals obstacles through vibration</span>
+          <span class="ptitle">Birdstop Fealty - CFD Wind-Load Study</span>
+          <span class="psum">Flight Systems Intern &middot; Fluent wind-load model + a printed perch shield that raised the critical wind speed 35 &rarr; 88 mph, validated in testing</span>
         </span>
         <span class="ptags">
-          <span class="tag">Arduino</span><span class="tag">Ultrasonic</span><span class="tag">Assistive Tech</span>
+          <span class="tag">Ansys Fluent</span><span class="tag">CFD</span><span class="tag">Testing</span>
         </span>
         <span class="chev" aria-hidden="true"></span>
       </button>
-      <div class="proj-wrap" id="p10" role="region">
+      <div class="proj-wrap" id="p1" role="region">
         <div class="proj-inner">
-
-          <div class="media-pair">
-            <img loading="lazy" decoding="async" data-src="images/hat1.jpg" alt="BAT Hat research poster">
-            <img loading="lazy" decoding="async" data-src="images/hat2.jpg" alt="BAT Hat worn by a user">
-          </div>
 
           <div class="proj-body">
             <div class="desc">
               <div class="cap"><div class="k">The problem</div>
-                <p>Canes, guide dogs, and human guides can struggle with moving objects, cost, or independence. The goal: an affordable wearable that helps blind and low-vision users sense nearby obstacles.</p></div>
+                <p>The Birdstop Fealty drone has to stay on its perch in wind. Find how gusts load it across every wind angle, and when it slides, tips, or lifts off.</p></div>
               <div class="cap"><div class="k">My role</div>
-                <p>Led a <strong>4-person team</strong> from idea to working prototype. Designed the distance-to-vibration control logic, worked on the sensor and motor circuit and its diagram, set the test goals (comfort, stability, accuracy, motor placement), and led the poster and presentation.</p></div>
-              <div class="cap"><div class="k">How it works</div>
-                <p>HC-SR04 ultrasonic sensors (2&ndash;400&nbsp;cm) feed an Arduino that drives vibration motors in three directions, buzzing harder as objects get closer. It clips onto a cap, works alongside a cane, and pops off for cleaning.</p></div>
+                <p>As a flight systems intern at Birdstop, modeled the perched quadcopter in Ansys Fluent (k-omega SST) across <strong>20 wind angles</strong> and <strong>4 configurations</strong>, with local face sizing and inflation layers under a 1-million-cell limit. Built an F&nbsp;&prop;&nbsp;V&sup2; failure model for sliding, tipping, and lift-off from the CFD forces and gauge-measured friction, Reynolds-independent from 5 to 200&nbsp;mph.</p></div>
+              <div class="cap"><div class="k">What went wrong</div>
+                <p>Started with no CFD experience: chose the software and learned the workflow from research, coworkers, and AI tools. The original drone CAD wouldn&rsquo;t converge because it was full of tiny edges and faces, so I rebuilt a cleaned-up simulation model that did.</p></div>
               <div class="cap"><div class="k">Outcome</div>
-                <p>In user testing: 6.8/10 average comfort (up to 8), best accuracy out to ~13 ft, and rated intuitive. Identified <strong>four design improvements</strong> for the next version.</p></div>
+                <p>Worst case was a critical speed of <strong>35&nbsp;mph</strong>. Designed a 3D-printed perch shield that cut drag by up to <strong>~47%</strong> and added friction, raising the predicted critical speed to <strong>88&nbsp;mph</strong>. Wind-blower tests confirmed sliding as the failure mode at <strong>80&nbsp;mph</strong>.</p></div>
             </div>
             <div class="specs">
               <div class="st">Specifications</div>
-              <div class="spec"><span class="sk">Role</span><span class="sv">Team lead</span></div>
-              <div class="spec"><span class="sk">Dates</span><span class="sv">Jan &ndash; Mar 2025</span></div>
-              <div class="spec"><span class="sk">Team</span><span class="sv">4 people</span></div>
-              <div class="spec"><span class="sk">Sensors</span><span class="sv">HC-SR04 ultrasonic</span></div>
-              <div class="spec"><span class="sk">Controller</span><span class="sv">Arduino</span></div>
-              <div class="spec"><span class="sk">Feedback</span><span class="sv">Vibration (3 dir)</span></div>
-              <div class="spec"><span class="sk">Accuracy</span><span class="sv">~13 ft</span></div>
+              <div class="spec"><span class="sk">Role</span><span class="sv">Flight Systems Intern</span></div>
+              <div class="spec"><span class="sk">Dates</span><span class="sv">Jun &ndash; Aug 2026</span></div>
+              <div class="spec"><span class="sk">Location</span><span class="sv">Detroit, MI</span></div>
+              <div class="spec"><span class="sk">Solver</span><span class="sv">Ansys Fluent &middot; k-&omega; SST</span></div>
+              <div class="spec"><span class="sk">Sweep</span><span class="sv">20 angles &times; 4 configs</span></div>
+              <div class="spec"><span class="sk">Mesh</span><span class="sv">&le; 1M cells</span></div>
+              <div class="spec"><span class="sk">Failure modes</span><span class="sv">Slide / Tip / Lift-off</span></div>
+              <div class="spec"><span class="sk">Crit. speed</span><span class="sv">35 &rarr; 88 mph</span></div>
+              <div class="spec"><span class="sk">Validated</span><span class="sv">Sliding at 80 mph</span></div>
             </div>
           </div>
 
@@ -1025,43 +1028,46 @@ if __name__ == "__main__":
       </div>
     </article>
 
-    <article class="proj panel reveal" data-cat="aircraft">
-      <button class="proj-head" aria-expanded="false" aria-controls="p1">
-        <span class="pthumb noimg"><span class="nk">CFD</span><span class="nv">35 &rarr; 88 mph</span></span>
+    <article class="proj panel reveal" data-cat="electronics">
+      <button class="proj-head" aria-expanded="false" aria-controls="p10">
+        <span class="pthumb"><img src="images/thumbs/hat1.jpg" alt="" loading="lazy"></span>
         <span class="pmain">
-          <span class="ptitle">Birdstop Fealty - CFD Wind-Load Study</span>
-          <span class="psum">Flight Systems Intern &middot; Fluent wind-load model + a printed perch shield that raised the critical wind speed 35 &rarr; 88 mph, validated in testing</span>
+          <span class="ptitle">BAT Hat - Obstacle-Detection Wearable</span>
+          <span class="psum">Led a 4-person team building a cap-mounted ultrasonic wearable that signals obstacles through vibration</span>
         </span>
         <span class="ptags">
-          <span class="tag">Ansys Fluent</span><span class="tag">CFD</span><span class="tag">Testing</span>
+          <span class="tag">Arduino</span><span class="tag">Ultrasonic</span><span class="tag">Assistive Tech</span>
         </span>
         <span class="chev" aria-hidden="true"></span>
       </button>
-      <div class="proj-wrap" id="p1" role="region">
+      <div class="proj-wrap" id="p10" role="region">
         <div class="proj-inner">
+
+          <div class="media-pair">
+            <img loading="lazy" decoding="async" data-src="images/hat1.jpg" alt="BAT Hat research poster">
+            <img loading="lazy" decoding="async" data-src="images/hat2.jpg" alt="BAT Hat worn by a user">
+          </div>
 
           <div class="proj-body">
             <div class="desc">
               <div class="cap"><div class="k">The problem</div>
-                <p>The Birdstop Fealty drone has to stay on its perch in wind. Find how gusts load it across every wind angle, and when it slides, tips, or lifts off.</p></div>
+                <p>Canes, guide dogs, and human guides can struggle with moving objects, cost, or independence. The goal: an affordable wearable that helps blind and low-vision users sense nearby obstacles.</p></div>
               <div class="cap"><div class="k">My role</div>
-                <p>As a flight systems intern at Birdstop, modeled the perched quadcopter in Ansys Fluent (k-omega SST) across <strong>20 wind angles</strong> and <strong>4 configurations</strong>, with local face sizing and inflation layers under a 1-million-cell limit. Built an F&nbsp;&prop;&nbsp;V&sup2; failure model for sliding, tipping, and lift-off from the CFD forces and gauge-measured friction, Reynolds-independent from 5 to 200&nbsp;mph.</p></div>
-              <div class="cap"><div class="k">What went wrong</div>
-                <p>Started with no CFD experience: chose the software and learned the workflow from research, coworkers, and AI tools. The original drone CAD wouldn&rsquo;t converge because it was full of tiny edges and faces, so I rebuilt a cleaned-up simulation model that did.</p></div>
+                <p>Led a <strong>4-person team</strong> from idea to working prototype. Designed the distance-to-vibration control logic, worked on the sensor and motor circuit and its diagram, set the test goals (comfort, stability, accuracy, motor placement), and led the poster and presentation.</p></div>
+              <div class="cap"><div class="k">How it works</div>
+                <p>HC-SR04 ultrasonic sensors (2&ndash;400&nbsp;cm) feed an Arduino that drives vibration motors in three directions, buzzing harder as objects get closer. It clips onto a cap, works alongside a cane, and pops off for cleaning.</p></div>
               <div class="cap"><div class="k">Outcome</div>
-                <p>Worst case was a critical speed of <strong>35&nbsp;mph</strong>. Designed a 3D-printed perch shield that cut drag by up to <strong>~47%</strong> and added friction, raising the predicted critical speed to <strong>88&nbsp;mph</strong>. Wind-blower tests confirmed sliding as the failure mode at <strong>80&nbsp;mph</strong>.</p></div>
+                <p>In user testing: 6.8/10 average comfort (up to 8), best accuracy out to ~13 ft, and rated intuitive. Identified <strong>four design improvements</strong> for the next version.</p></div>
             </div>
             <div class="specs">
               <div class="st">Specifications</div>
-              <div class="spec"><span class="sk">Role</span><span class="sv">Flight Systems Intern</span></div>
-              <div class="spec"><span class="sk">Dates</span><span class="sv">Jun &ndash; Aug 2026</span></div>
-              <div class="spec"><span class="sk">Location</span><span class="sv">Detroit, MI</span></div>
-              <div class="spec"><span class="sk">Solver</span><span class="sv">Ansys Fluent &middot; k-&omega; SST</span></div>
-              <div class="spec"><span class="sk">Sweep</span><span class="sv">20 angles &times; 4 configs</span></div>
-              <div class="spec"><span class="sk">Mesh</span><span class="sv">&le; 1M cells</span></div>
-              <div class="spec"><span class="sk">Failure modes</span><span class="sv">Slide / Tip / Lift-off</span></div>
-              <div class="spec"><span class="sk">Crit. speed</span><span class="sv">35 &rarr; 88 mph</span></div>
-              <div class="spec"><span class="sk">Validated</span><span class="sv">Sliding at 80 mph</span></div>
+              <div class="spec"><span class="sk">Role</span><span class="sv">Team lead</span></div>
+              <div class="spec"><span class="sk">Dates</span><span class="sv">Jan &ndash; Mar 2025</span></div>
+              <div class="spec"><span class="sk">Team</span><span class="sv">4 people</span></div>
+              <div class="spec"><span class="sk">Sensors</span><span class="sv">HC-SR04 ultrasonic</span></div>
+              <div class="spec"><span class="sk">Controller</span><span class="sv">Arduino</span></div>
+              <div class="spec"><span class="sk">Feedback</span><span class="sv">Vibration (3 dir)</span></div>
+              <div class="spec"><span class="sk">Accuracy</span><span class="sv">~13 ft</span></div>
             </div>
           </div>
 
