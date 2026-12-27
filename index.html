@@ -651,49 +651,47 @@
     </article>
 
     <article class="proj panel reveal" data-cat="aircraft">
-      <button class="proj-head" aria-expanded="false" aria-controls="p3">
-        <span class="pthumb"><img src="images/thumbs/birdstop1.jpg" alt="" loading="lazy"></span>
+      <button class="proj-head" aria-expanded="false" aria-controls="p1">
+        <span class="pthumb"><img src="images/thumbs/cfd2.jpg" alt="" loading="lazy"></span>
         <span class="pmain">
-          <span class="ptitle">Birdstop - Field Engineer</span>
-          <span class="psum">Redesigned the Beacon: 25% shorter, built in 1 day instead of 3, deployed to Spanish ATC</span>
+          <span class="ptitle">Birdstop Fealty - CFD Wind-Load Study</span>
+          <span class="psum">Flight Systems Intern &middot; Fluent wind-load model + a printed perch shield that raised the critical wind speed 35 &rarr; 88 mph, validated in testing</span>
         </span>
         <span class="ptags">
-          <span class="tag">SolidWorks</span><span class="tag">3D Printing</span><span class="tag">Manufacturing</span>
+          <span class="tag">Ansys Fluent</span><span class="tag">CFD</span><span class="tag">Testing</span>
         </span>
         <span class="chev" aria-hidden="true"></span>
       </button>
-      <div class="proj-wrap" id="p3" role="region">
+      <div class="proj-wrap" id="p1" role="region">
         <div class="proj-inner">
 
-          <div class="media-split fill">
-            <img loading="lazy" decoding="async" data-src="images/birdstop3.jpg" alt="Drone camera hardware inside a thermal test chamber" class="split-v">
-            <img loading="lazy" decoding="async" data-src="images/birdstop2.jpg" alt="Beacon internals: 3D-printed mounts holding the electronics on a rod frame" class="split-v">
-            <img loading="lazy" decoding="async" data-src="images/birdstop1.jpg" alt="Two finished Birdstop beacons" class="split-photo">
+          <div class="cfd-pair">
+            <img data-src="images/cfd2.jpg" alt="Streamlines colored by velocity around the perched drone">
+            <img data-src="images/cfd1.jpg" alt="Pressure contour on the drone and perch">
           </div>
 
           <div class="proj-body">
             <div class="desc">
-              <div class="cap"><div class="k">The role</div>
-                <p>One of the first engineers at a hardware startup, covering design, manufacturing, and field deployment. The Beacon is a remote monitoring unit; one deployment tracked bird activity around air traffic in Spain.</p></div>
-              <div class="cap"><div class="k">The Beacon</div>
-                <p>Designed <strong>50+</strong> FDM/SLA parts that consolidate the drone and beacon electronics (routers, power banks, fans, wiring), shrinking the unit from <strong>4&nbsp;ft to 3&nbsp;ft</strong>. The new layout cut build time from <strong>3 days to 1</strong> for an <strong>8-beacon deployment to Spanish air traffic control</strong>.</p></div>
-              <div class="cap"><div class="k">Drones, R&amp;D &amp; field</div>
-                <p>Flew <strong>8+</strong> Part 107 UAV tests and led 35&ndash;55&deg;C thermal chamber tests that traced overheating to the battery and Jetson. Assemble drones (mounts, jigs, soldering, wiring, firmware), make toleranced SolidWorks drawings for the team, and install and maintain units on-site, including rooftops.</p></div>
-              <div class="cap"><div class="k">Impact</div>
-                <p>The Spain deployment validated reliable data transmission and bird/aircraft detection.</p></div>
+              <div class="cap"><div class="k">The problem</div>
+                <p>The Birdstop Fealty drone has to stay on its perch in wind. Find how gusts load it across every wind angle, and when it slides, tips, or lifts off.</p></div>
+              <div class="cap"><div class="k">My role</div>
+                <p>As a flight systems intern at Birdstop, modeled the perched quadcopter in Ansys Fluent (k-omega SST) across <strong>20 wind angles</strong> and <strong>4 configurations</strong>, with local face sizing and inflation layers under a 1-million-cell limit. Built an F&nbsp;&prop;&nbsp;V&sup2; failure model for sliding, tipping, and lift-off from the CFD forces and gauge-measured friction, Reynolds-independent from 5 to 200&nbsp;mph.</p></div>
+              <div class="cap"><div class="k">What went wrong</div>
+                <p>Started with no CFD experience: chose the software and learned the workflow from research, coworkers, and AI tools. The original drone CAD wouldn&rsquo;t converge because it was full of tiny edges and faces, so I rebuilt a cleaned-up simulation model that did.</p></div>
+              <div class="cap"><div class="k">Outcome</div>
+                <p>Worst case was a critical speed of <strong>35&nbsp;mph</strong>. Designed a 3D-printed perch shield that cut drag by up to <strong>~47%</strong> and added friction, raising the predicted critical speed to <strong>88&nbsp;mph</strong>. Wind-blower tests confirmed sliding as the failure mode at <strong>80&nbsp;mph</strong>.</p></div>
             </div>
             <div class="specs">
               <div class="st">Specifications</div>
-              <div class="spec"><span class="sk">Role</span><span class="sv">Field Engineer</span></div>
-              <div class="spec"><span class="sk">Dates</span><span class="sv">Mar 2025 &ndash; Present</span></div>
-              <div class="spec"><span class="sk">Location</span><span class="sv">Concord, CA</span></div>
-              <div class="spec"><span class="sk">Parts</span><span class="sv">50+ FDM/SLA</span></div>
-              <div class="spec"><span class="sk">Beacon height</span><span class="sv">4 &rarr; 3 ft</span></div>
-              <div class="spec"><span class="sk">Build time</span><span class="sv">3 days &rarr; 1 day</span></div>
-              <div class="spec"><span class="sk">Deployment</span><span class="sv">8 beacons, Spanish ATC</span></div>
-              <div class="spec"><span class="sk">Thermal tests</span><span class="sv">35&ndash;55&deg;C</span></div>
-              <div class="spec"><span class="sk">Flight tests</span><span class="sv">8+ (Part 107)</span></div>
-              <a class="link" href="https://birdstop.io" target="_blank" rel="noopener">birdstop.io &rarr;</a>
+              <div class="spec"><span class="sk">Role</span><span class="sv">Flight Systems Intern</span></div>
+              <div class="spec"><span class="sk">Dates</span><span class="sv">Jun &ndash; Aug 2026</span></div>
+              <div class="spec"><span class="sk">Location</span><span class="sv">Detroit, MI</span></div>
+              <div class="spec"><span class="sk">Solver</span><span class="sv">Ansys Fluent &middot; k-&omega; SST</span></div>
+              <div class="spec"><span class="sk">Sweep</span><span class="sv">20 angles &times; 4 configs</span></div>
+              <div class="spec"><span class="sk">Mesh</span><span class="sv">&le; 1M cells</span></div>
+              <div class="spec"><span class="sk">Failure modes</span><span class="sv">Slide / Tip / Lift-off</span></div>
+              <div class="spec"><span class="sk">Crit. speed</span><span class="sv">35 &rarr; 88 mph</span></div>
+              <div class="spec"><span class="sk">Validated</span><span class="sv">Sliding at 80 mph</span></div>
             </div>
           </div>
 
@@ -944,47 +942,49 @@ if __name__ == "__main__":
     </article>
 
     <article class="proj panel reveal" data-cat="aircraft">
-      <button class="proj-head" aria-expanded="false" aria-controls="p1">
-        <span class="pthumb"><img src="images/thumbs/cfd2.jpg" alt="" loading="lazy"></span>
+      <button class="proj-head" aria-expanded="false" aria-controls="p3">
+        <span class="pthumb"><img src="images/thumbs/birdstop1.jpg" alt="" loading="lazy"></span>
         <span class="pmain">
-          <span class="ptitle">Birdstop Fealty - CFD Wind-Load Study</span>
-          <span class="psum">Flight Systems Intern &middot; Fluent wind-load model + a printed perch shield that raised the critical wind speed 35 &rarr; 88 mph, validated in testing</span>
+          <span class="ptitle">Birdstop - Field Engineer</span>
+          <span class="psum">Redesigned the Beacon: 25% shorter, built in 1 day instead of 3, deployed to Spanish ATC</span>
         </span>
         <span class="ptags">
-          <span class="tag">Ansys Fluent</span><span class="tag">CFD</span><span class="tag">Testing</span>
+          <span class="tag">SolidWorks</span><span class="tag">3D Printing</span><span class="tag">Manufacturing</span>
         </span>
         <span class="chev" aria-hidden="true"></span>
       </button>
-      <div class="proj-wrap" id="p1" role="region">
+      <div class="proj-wrap" id="p3" role="region">
         <div class="proj-inner">
 
-          <div class="cfd-pair">
-            <img data-src="images/cfd2.jpg" alt="Streamlines colored by velocity around the perched drone">
-            <img data-src="images/cfd1.jpg" alt="Pressure contour on the drone and perch">
+          <div class="media-split fill">
+            <img loading="lazy" decoding="async" data-src="images/birdstop3.jpg" alt="Drone camera hardware inside a thermal test chamber" class="split-v">
+            <img loading="lazy" decoding="async" data-src="images/birdstop2.jpg" alt="Beacon internals: 3D-printed mounts holding the electronics on a rod frame" class="split-v">
+            <img loading="lazy" decoding="async" data-src="images/birdstop1.jpg" alt="Two finished Birdstop beacons" class="split-photo">
           </div>
 
           <div class="proj-body">
             <div class="desc">
-              <div class="cap"><div class="k">The problem</div>
-                <p>The Birdstop Fealty drone has to stay on its perch in wind. Find how gusts load it across every wind angle, and when it slides, tips, or lifts off.</p></div>
-              <div class="cap"><div class="k">My role</div>
-                <p>As a flight systems intern at Birdstop, modeled the perched quadcopter in Ansys Fluent (k-omega SST) across <strong>20 wind angles</strong> and <strong>4 configurations</strong>, with local face sizing and inflation layers under a 1-million-cell limit. Built an F&nbsp;&prop;&nbsp;V&sup2; failure model for sliding, tipping, and lift-off from the CFD forces and gauge-measured friction, Reynolds-independent from 5 to 200&nbsp;mph.</p></div>
-              <div class="cap"><div class="k">What went wrong</div>
-                <p>Started with no CFD experience: chose the software and learned the workflow from research, coworkers, and AI tools. The original drone CAD wouldn&rsquo;t converge because it was full of tiny edges and faces, so I rebuilt a cleaned-up simulation model that did.</p></div>
-              <div class="cap"><div class="k">Outcome</div>
-                <p>Worst case was a critical speed of <strong>35&nbsp;mph</strong>. Designed a 3D-printed perch shield that cut drag by up to <strong>~47%</strong> and added friction, raising the predicted critical speed to <strong>88&nbsp;mph</strong>. Wind-blower tests confirmed sliding as the failure mode at <strong>80&nbsp;mph</strong>.</p></div>
+              <div class="cap"><div class="k">The role</div>
+                <p>One of the first engineers at a hardware startup, covering design, manufacturing, and field deployment. The Beacon is a remote monitoring unit; one deployment tracked bird activity around air traffic in Spain.</p></div>
+              <div class="cap"><div class="k">The Beacon</div>
+                <p>Designed <strong>50+</strong> FDM/SLA parts that consolidate the drone and beacon electronics (routers, power banks, fans, wiring), shrinking the unit from <strong>4&nbsp;ft to 3&nbsp;ft</strong>. The new layout cut build time from <strong>3 days to 1</strong> for an <strong>8-beacon deployment to Spanish air traffic control</strong>.</p></div>
+              <div class="cap"><div class="k">Drones, R&amp;D &amp; field</div>
+                <p>Flew <strong>8+</strong> Part 107 UAV tests and led 35&ndash;55&deg;C thermal chamber tests that traced overheating to the battery and Jetson. Assemble drones (mounts, jigs, soldering, wiring, firmware), make toleranced SolidWorks drawings for the team, and install and maintain units on-site, including rooftops.</p></div>
+              <div class="cap"><div class="k">Impact</div>
+                <p>The Spain deployment validated reliable data transmission and bird/aircraft detection.</p></div>
             </div>
             <div class="specs">
               <div class="st">Specifications</div>
-              <div class="spec"><span class="sk">Role</span><span class="sv">Flight Systems Intern</span></div>
-              <div class="spec"><span class="sk">Dates</span><span class="sv">Jun &ndash; Aug 2026</span></div>
-              <div class="spec"><span class="sk">Location</span><span class="sv">Detroit, MI</span></div>
-              <div class="spec"><span class="sk">Solver</span><span class="sv">Ansys Fluent &middot; k-&omega; SST</span></div>
-              <div class="spec"><span class="sk">Sweep</span><span class="sv">20 angles &times; 4 configs</span></div>
-              <div class="spec"><span class="sk">Mesh</span><span class="sv">&le; 1M cells</span></div>
-              <div class="spec"><span class="sk">Failure modes</span><span class="sv">Slide / Tip / Lift-off</span></div>
-              <div class="spec"><span class="sk">Crit. speed</span><span class="sv">35 &rarr; 88 mph</span></div>
-              <div class="spec"><span class="sk">Validated</span><span class="sv">Sliding at 80 mph</span></div>
+              <div class="spec"><span class="sk">Role</span><span class="sv">Field Engineer</span></div>
+              <div class="spec"><span class="sk">Dates</span><span class="sv">Mar 2025 &ndash; Present</span></div>
+              <div class="spec"><span class="sk">Location</span><span class="sv">Concord, CA</span></div>
+              <div class="spec"><span class="sk">Parts</span><span class="sv">50+ FDM/SLA</span></div>
+              <div class="spec"><span class="sk">Beacon height</span><span class="sv">4 &rarr; 3 ft</span></div>
+              <div class="spec"><span class="sk">Build time</span><span class="sv">3 days &rarr; 1 day</span></div>
+              <div class="spec"><span class="sk">Deployment</span><span class="sv">8 beacons, Spanish ATC</span></div>
+              <div class="spec"><span class="sk">Thermal tests</span><span class="sv">35&ndash;55&deg;C</span></div>
+              <div class="spec"><span class="sk">Flight tests</span><span class="sv">8+ (Part 107)</span></div>
+              <a class="link" href="https://birdstop.io" target="_blank" rel="noopener">birdstop.io &rarr;</a>
             </div>
           </div>
 
