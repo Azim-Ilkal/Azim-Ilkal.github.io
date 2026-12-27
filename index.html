@@ -171,6 +171,9 @@
   .media-photo{display:block;width:auto;max-width:100%;max-height:480px;margin:0 auto;border-top:1px solid var(--line);grid-column:1 / -1;justify-self:center;align-self:start}
   .media-split{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);border-top:1px solid var(--line)}
   .media-split > *{border-top:none}
+  .cfd-pair{display:grid;grid-template-columns:16fr 9fr;gap:2px;background:var(--line)}
+  .cfd-pair img{width:100%;height:100%;object-fit:cover;display:block;background:#f4f5f8}
+  @media(max-width:700px){.cfd-pair{grid-template-columns:1fr}.cfd-pair img{height:auto}}
   .media-split .split-v{grid-column:1}
   .media-split img.split-v{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
   .media-split .split-photo{grid-column:2;grid-row:1 / span 2;width:100%;height:100%;object-fit:cover;min-height:0}
@@ -942,7 +945,7 @@ if __name__ == "__main__":
 
     <article class="proj panel reveal" data-cat="aircraft">
       <button class="proj-head" aria-expanded="false" aria-controls="p1">
-        <span class="pthumb noimg"><span class="nk">CFD</span><span class="nv">35 &rarr; 88 mph</span></span>
+        <span class="pthumb"><img src="images/thumbs/cfd2.jpg" alt="" loading="lazy"></span>
         <span class="pmain">
           <span class="ptitle">Birdstop Fealty - CFD Wind-Load Study</span>
           <span class="psum">Flight Systems Intern &middot; Fluent wind-load model + a printed perch shield that raised the critical wind speed 35 &rarr; 88 mph, validated in testing</span>
@@ -954,6 +957,11 @@ if __name__ == "__main__":
       </button>
       <div class="proj-wrap" id="p1" role="region">
         <div class="proj-inner">
+
+          <div class="cfd-pair">
+            <img data-src="images/cfd2.jpg" alt="Streamlines colored by velocity around the perched drone">
+            <img data-src="images/cfd1.jpg" alt="Pressure contour on the drone and perch">
+          </div>
 
           <div class="proj-body">
             <div class="desc">
