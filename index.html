@@ -99,6 +99,8 @@
   .titleblock::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
 
   .avail{display:inline-flex;align-items:center;gap:9px;font-size:13px;color:var(--accent-ink);background:var(--accent-soft);border:1px solid rgba(74,92,214,.22);padding:6px 14px;border-radius:20px;margin-bottom:14px}
+  .avail .loc{white-space:nowrap}
+  @media(max-width:600px){.avail{border-radius:14px}.avail .loc{display:block}.avail .sep{display:none}}
   .avail .pulse{width:8px;height:8px;border-radius:50%;background:var(--accent);position:relative}
   .avail .pulse::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--accent);opacity:.5;animation:ping 1.8s ease-out infinite}
   @keyframes ping{0%{transform:scale(.6);opacity:.6}100%{transform:scale(1.8);opacity:0}}
@@ -359,7 +361,7 @@
     <div class="hero-main">
       <div class="hero-text">
 
-    <span class="avail"><span class="pulse"></span> Open to 2027 internships</span>
+    <span class="avail"><span class="pulse"></span> <span>Open to 2027 internships <span class="loc"><span class="sep">&middot; </span>Open to relocation</span></span></span>
 
     <div class="kicker">Mechanical &amp; Aerospace Engineering &middot; UC Davis &rsquo;28</div>
 
@@ -433,7 +435,8 @@
                 payloads on a kit-based airframe.</p></div>
               <div class="cap"><div class="k">My role</div>
                 <p>As the club's Manufacturing Officer, manufactured the fins and nose cones for
-                <strong>2 rockets</strong> and built the avionics bay in Fusion 360, housing the GPS,
+                <strong>2 rockets</strong>. Laser-cut the fins, epoxied them through the airframe
+                to the motor mount, and laid fiberglass over them for strength. Also built the avionics bay in Fusion 360, housing the GPS,
                 altimeter, and flight computer. On launch day, helped assemble the full vehicle
                 and test the electronics. Also led CAD and manufacturing workshops for
                 <strong>5+ team members</strong>, covering Fusion 360 and SolidWorks basics,
@@ -491,8 +494,9 @@
                 <p>Build the team&rsquo;s first-ever aero package - front wing, rear wing,
                 and endplates - in carbon fiber for the Formula SAE car.</p></div>
               <div class="cap"><div class="k">My role</div>
-                <p>Contributed STAR-CCM+ drag and downforce simulations of <strong>5+ wing
-                designs</strong>. Then built the carbon-fiber front wing, rear wing, and endplates:
+                <p>Ran STAR-CCM+ drag and downforce simulations on <strong>5+ wing
+                designs</strong> from the team's setups, then pulled the results and reported them
+                back to the aero group to guide the design. Then built the carbon-fiber front wing, rear wing, and endplates:
                 designed the jigs, machined the molds on a CNC router and laser cutter, and laid up
                 the parts using wet layup and vacuum bagging.</p></div>
               <div class="cap"><div class="k">Outcome</div>
@@ -706,7 +710,7 @@
                 <p>Redesigned the Beacon's internals - engineered <strong>50+</strong> FDM/SLA parts
                 that consolidate its drone and beacon electronics (routers, power banks, fans, and
                 wiring), shrinking the unit from <strong>4&nbsp;ft to 3&nbsp;ft</strong> tall. A
-                redesigned layout cut build time from <strong>3 days to 1</strong> for a
+                redesigned layout cut build time from <strong>3 days to 1</strong> for an
                 <strong>8-beacon deployment to Spanish air traffic control</strong>.</p></div>
               <div class="cap"><div class="k">Drones, R&amp;D &amp; field</div>
                 <p>Flew <strong>8+</strong> Part 107 UAV tests and led 35&ndash;55&deg;C thermal
@@ -1336,7 +1340,7 @@ if __name__ == "__main__":
       <div class="lrow"><div class="lk">CAD &amp; design</div>
         <div class="lv"><span class="chip">SolidWorks</span><span class="chip">CATIA</span><span class="chip">Onshape</span><span class="chip">Fusion 360</span><span class="chip">GD&amp;T</span><span class="chip">Drafting</span></div></div>
       <div class="lrow"><div class="lk">Analysis</div>
-        <div class="lv"><span class="chip">Ansys Fluent (CFD)</span><span class="chip">Ansys Mechanical (FEA)</span><span class="chip">STAR-CCM+</span><span class="chip">OpenRocket</span></div></div>
+        <div class="lv"><span class="chip">CFD</span><span class="chip">Ansys Fluent</span><span class="chip">FEA</span><span class="chip">Ansys Mechanical</span><span class="chip">STAR-CCM+</span><span class="chip">OpenRocket</span></div></div>
       <div class="lrow"><div class="lk">Programming &amp; data</div>
         <div class="lv"><span class="chip">Python</span><span class="chip">MATLAB</span><span class="chip">Simulink</span><span class="chip">Arduino</span><span class="chip">Excel</span><span class="chip">GitHub</span></div></div>
       <div class="lrow"><div class="lk">Electronics</div>
